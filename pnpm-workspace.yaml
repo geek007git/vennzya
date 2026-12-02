@@ -5,3 +5,7 @@ allowBuilds:
   prisma: true
   protobufjs: true
   sharp: true
+
+overrides:
+  'cross-spawn@>=7.0.0 <7.1.0': 7.1.0
+  'proxy-addr@>=2.0.0 <2.0.8': 2.0.8
